@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Shun Sakai
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
+
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
   extends: [
@@ -11,4 +12,8 @@
     ":configMigration",
   ],
   minimumReleaseAge: "7 days",
+  cargo: {
+    extends: [":maintainLockFilesWeekly"],
+    rangeStrategy: "bump",
+  },
 }

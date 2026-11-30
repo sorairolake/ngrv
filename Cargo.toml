@@ -6,7 +6,7 @@
 name = "ngrv"
 version = "0.1.3"
 edition = "2024"
-rust-version = "1.85.0"
+rust-version = "1.87.0"
 description = "A terminal-based pipe viewer similar to `pv(1)`"
 repository = "https://github.com/sorairolake/ngrv"
 license = "GPL-3.0-or-later"

@@ -20,6 +20,10 @@ project adheres to https://semver.org/[Semantic Versioning].
 
 * Add more archive formats for releases ({pull-request-url}/118[#118])
 
+=== Changed
+
+* Bump MSRV to 1.87.0 ({pull-request-url}/366[#366])
+
 == {compare-url}/v0.1.2\...v0.1.3[0.1.3] - 2025-07-28
 
 === Changed
